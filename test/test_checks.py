@@ -64,10 +64,23 @@ def test_bad_function_call():
 def test_arithmetic_and_unpacking():
     filename = get_absolute_path('data/arithmetic.py')
     assert list(get_comma_errors(get_tokens(filename))) == [
-        {'col': 9, 'line': 2, 'message': 'C812 missing trailing comma'},
-        {'col': 8, 'line': 6, 'message': 'C812 missing trailing comma'},
-        {'col': 11, 'line': 9, 'message': 'C812 missing trailing comma'},
-        {'col': 9, 'line': 15, 'message': C815},
+        {'col': 11, 'line': 2, 'message': 'C812 missing trailing comma'},
+        {'col': 9, 'line': 7, 'message': 'C812 missing trailing comma'},
+        {'col': 7, 'line': 11, 'message': 'C812 missing trailing comma'},
+        {'col': 5, 'line': 16, 'message': 'C812 missing trailing comma'},
+        {'col': 5, 'line': 20, 'message': 'C812 missing trailing comma'},
+        {'col': 8, 'line': 24, 'message': 'C812 missing trailing comma'},
+        {'col': 5, 'line': 29, 'message': 'C812 missing trailing comma'},
+        {'col': 5, 'line': 33, 'message': 'C812 missing trailing comma'},
+        {'col': 13, 'line': 37, 'message': 'C812 missing trailing comma'},
+        {'col': 15, 'line': 40, 'message': 'C812 missing trailing comma'},
+        {'col': 13, 'line': 44, 'message': 'C812 missing trailing comma'},
+        {'col': 14, 'line': 48, 'message': 'C812 missing trailing comma'},
+        {'col': 13, 'line': 51, 'message': 'C812 missing trailing comma'},
+        {'col': 15, 'line': 54, 'message': 'C812 missing trailing comma'},
+        {'col': 5, 'line': 61, 'message': 'C812 missing trailing comma'},
+        {'col': 5, 'line': 68, 'message': C815},
+        {'col': 9, 'line': 73, 'message': C815},
     ]
 
 
